@@ -21,22 +21,20 @@
 
 ---
 
-### 🛰️ System Telemetry
+### 💻 `$ whoami`
 
 ```yaml
-# hilman@orbit-net:~$ cat /etc/node-info.yml
-node:
-  user: Hilman (@hilmanhaku)
-  program: Informatics Education Student
-  organization: ORBIT (IT-Based Organization) — Networking Division
-  core_domain: Computer Networking & Infrastructure
-
-capabilities:
+name: Hilman (@hilmanhaku)
+education: Informatics Education Student
+primary_focus: Computer Networking & Infrastructure
+organization: ORBIT (IT-Based Organization) — Networking Division
+dev_stack:
   networking: [Cisco, MikroTik, Wireshark, Linux, Bash, Docker]
-  mobile_web: [Android, Kotlin, HTML5, CSS3, JavaScript, PHP, Laravel]
-  core_&_db: [VB.NET, C++, Python, MySQL]
-
-ping: "127.0.0.1 -> Exploring packets, servers, & clean code ⚡"
+  mobile: [Android, Kotlin]
+  web: [HTML5, CSS3, JavaScript, PHP, Laravel]
+  desktop_&_core: [VB.NET, C++, Python]
+  database: [MySQL]
+status: Currently Learning, Labbing, & Building 🚀
 ```
 
 ---
@@ -124,7 +122,7 @@ ping: "127.0.0.1 -> Exploring packets, servers, & clean code ⚡"
 
 ---
 
-### 📊 GitHub Telemetry & Trophies
+### 📊 GitHub Analytics & Trophies
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
