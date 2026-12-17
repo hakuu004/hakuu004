@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/hilmanhaku">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Hilman!+%F0%9F%91%8B;Computer+Networking+%26+Infrastructure;ORBIT+IT+Organization+%E2%80%94+Networking;Android+(Kotlin)+%7C+Laravel+%7C+VB.NET+%7C+C%2B%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Hilman!+%F0%9F%91%8B;Computer+Networking+%26+Infrastructure;Android+(Kotlin)+%7C+Laravel+%7C+VB.NET+%7C+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <p>
