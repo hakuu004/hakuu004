@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Fresh Teal-Cyan Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:2dd4bf&height=230&section=header&text=Hilman%20(%40hilmanhaku)&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Education%20%7C%20Computer%20Networking%20%7C%20Software%20Dev&descSize=16&descAlignY=58&animation=fadeIn" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:2dd4bf&height=230&section=header&text=Hilman%20(%40hakuu004)&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Education%20%7C%20Computer%20Networking%20%7C%20Software%20Dev&descSize=16&descAlignY=58&animation=fadeIn" alt="Header Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/hilmanhaku">
